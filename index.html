@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Logo Architect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <div class="brand">
+                <svg class="brand-icon" viewBox="0 0 36 36" width="36" height="36">
+                    <rect x="2" y="2" width="32" height="32" rx="8" fill="none" stroke="url(#brandGrad)" stroke-width="3"/>
+                    <text x="18" y="24" text-anchor="middle" font-size="18" font-weight="700" fill="url(#brandGrad)" font-family="Georgia, serif">L</text>
+                    <defs>
+                        <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#6366f1"/>
+                            <stop offset="100%" stop-color="#a855f7"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <h1>Personal Logo Architect</h1>
+            </div>
+            <p class="tagline">Generate professional logos instantly — no design skills needed</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="input-section">
+            <div class="card">
+                <h2>Design Your Logo</h2>
+                <div class="form-group">
+                    <label for="businessName">Business Name</label>
+                    <input type="text" id="businessName" placeholder="e.g. Brew & Bean" maxlength="30" autocomplete="off">
+                </div>
+                <div class="form-group">
+                    <label for="vibe">Vibe / Style</label>
+                    <input type="text" id="vibe" placeholder="e.g. coffee, luxury, tech, nature" maxlength="40" autocomplete="off">
+                    <span class="hint">Try: coffee, tech, luxury, nature, ocean, creative, fitness, food, music, space</span>
+                </div>
+                <button id="generateBtn" type="button">Generate Logo</button>
+                <p id="errorMsg" class="error-msg" role="alert"></p>
+            </div>
+        </section>
+
+        <section class="output-section hidden" id="outputSection">
+            <div class="card output-card">
+                <div id="logoContainer"></div>
+                <div class="actions">
+                    <button id="downloadBtn" type="button" class="btn-secondary">Download as PNG</button>
+                    <button id="regenerateBtn" type="button" class="btn-outline">Shuffle Layout</button>
+                </div>
+            </div>
+            <div class="palette-strip" id="paletteStrip"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built with HTML, CSS &amp; Vanilla JavaScript — No external libraries</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

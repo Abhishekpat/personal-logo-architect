@@ -1,0 +1,286 @@
+/* ============================================
+   PERSONAL LOGO ARCHITECT — Styles
+   ============================================ */
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #6366f1;
+    --primary-light: #a855f7;
+    --bg: #f8f9fc;
+    --surface: #ffffff;
+    --text: #1e1e2e;
+    --text-muted: #6b7280;
+    --border: #e5e7eb;
+    --radius: 12px;
+    --shadow: 0 4px 24px rgba(0,0,0,0.06);
+    --shadow-lg: 0 8px 40px rgba(0,0,0,0.10);
+    --transition: 0.25s ease;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    line-height: 1.5;
+}
+
+/* ---------- Header ---------- */
+header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 1.25rem 1.5rem;
+}
+
+.header-inner {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+}
+
+.brand h1 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.tagline {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-top: 0.2rem;
+    padding-left: 2.65rem;
+}
+
+/* ---------- Main ---------- */
+main {
+    flex: 1;
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* ---------- Card ---------- */
+.card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 2rem;
+    box-shadow: var(--shadow);
+}
+
+.card h2 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+/* ---------- Form ---------- */
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 0.35rem;
+    color: var(--text);
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.7rem 0.9rem;
+    font-size: 0.95rem;
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    background: var(--bg);
+    color: var(--text);
+    outline: none;
+    transition: border-color var(--transition);
+    font-family: inherit;
+}
+
+.form-group input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(99,102,241,0.12);
+}
+
+.form-group input::placeholder {
+    color: #9ca3af;
+}
+
+.hint {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-top: 0.3rem;
+}
+
+/* ---------- Buttons ---------- */
+button {
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    transition: all var(--transition);
+}
+
+#generateBtn {
+    width: 100%;
+    padding: 0.75rem;
+    color: #fff;
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    margin-top: 0.5rem;
+    font-size: 0.95rem;
+}
+
+#generateBtn:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px rgba(99,102,241,0.3);
+}
+
+#generateBtn:active {
+    transform: translateY(0);
+}
+
+.btn-secondary {
+    padding: 0.65rem 1.4rem;
+    color: #fff;
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+}
+
+.btn-secondary:hover {
+    opacity: 0.9;
+}
+
+.btn-outline {
+    padding: 0.65rem 1.4rem;
+    color: var(--primary);
+    background: transparent;
+    border: 1.5px solid var(--primary) !important;
+}
+
+.btn-outline:hover {
+    background: rgba(99,102,241,0.06);
+}
+
+/* ---------- Error ---------- */
+.error-msg {
+    color: #ef4444;
+    font-size: 0.82rem;
+    min-height: 1.3rem;
+    margin-top: 0.6rem;
+    font-weight: 500;
+}
+
+/* ---------- Output ---------- */
+.output-section {
+    animation: fadeUp 0.4s ease;
+}
+
+.output-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+#logoContainer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+#logoContainer svg {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.actions {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.palette-strip {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    margin-top: 0.25rem;
+}
+
+.palette-strip .swatch {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 2px solid var(--border);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    transition: transform var(--transition);
+}
+
+.palette-strip .swatch:hover {
+    transform: scale(1.15);
+}
+
+/* ---------- Footer ---------- */
+footer {
+    text-align: center;
+    padding: 1.25rem;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border);
+    margin-top: auto;
+}
+
+/* ---------- Utility ---------- */
+.hidden {
+    display: none !important;
+}
+
+/* ---------- Animations ---------- */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+    header { padding: 1rem; }
+    main { padding: 1.25rem 1rem 2rem; }
+    .card { padding: 1.25rem; }
+    .brand h1 { font-size: 1.1rem; }
+    .tagline { padding-left: 0; margin-top: 0.4rem; }
+    .actions { flex-direction: column; width: 100%; }
+    .actions button { width: 100%; }
+}
