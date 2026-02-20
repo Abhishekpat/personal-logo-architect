@@ -16,7 +16,7 @@ A fully client-side web application that generates professional, unique logos in
 
 ## Demo
 
-[Live Demo](#) <!-- Replace with your deployed link -->
+[Live Demo](https://personal-logo-architect.netlify.app)
 
 ## How to Run Locally
 
